@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | ResolveDesk</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="btn btn-secondary menu-toggle" id="menuToggle"
+                aria-controls="sidenav" aria-expanded="false">Menu</button>
+        <span class="brand">ResolveDesk</span>
+      </div>
+      <div class="who">
+        <span>IT &middot; Employee &middot; Eve Employee</span>
+        <a class="btn btn-secondary" href="login.html">Sign out</a>
+      </div>
+    </header>
+
+    <nav class="sidenav" id="sidenav" aria-label="Main">
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+      <a href="#">Create ticket</a>
+      <a href="#">My tickets</a>
+      <a href="#">Knowledge base</a>
+    </nav>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="page-head">
+        <div>
+          <h1>Hello, Eve</h1>
+          <p class="supporting">Showing your tickets</p>
+        </div>
+        <a class="btn" href="#">Create ticket</a>
+      </div>
+
+      <section class="summary" aria-label="Ticket summary">
+        <a href="#"><span class="stat"><span class="stat-number">3</span>Active</span></a>
+        <a href="#"><span class="stat"><span class="stat-number">1</span>Due soon</span></a>
+        <a href="#"><span class="stat stat-overdue"><span class="stat-number">1</span>Overdue</span></a>
+        <a href="#"><span class="stat"><span class="stat-number">2</span>Resolved</span></a>
+      </section>
+
+      <div class="panels">
+        <section class="card" aria-labelledby="deadlinesTitle">
+          <h2 id="deadlinesTitle">Upcoming deadlines</h2>
+          <ul class="list">
+            <li>
+              <span><a href="#">RD-1042</a> VPN rejects my new password</span>
+              <span class="badge badge-overdue">Response &middot; 4m overdue</span>
+            </li>
+            <li>
+              <span><a href="#">RD-1045</a> Printer offline on floor 3</span>
+              <span class="badge badge-soon">Resolution &middot; 22m left</span>
+            </li>
+            <li>
+              <span><a href="#">RD-1047</a> Request a second monitor</span>
+              <span class="badge">Resolution &middot; 2d 3h left</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="repliesTitle">
+          <h2 id="repliesTitle">Recent replies</h2>
+          <ul class="list">
+            <li>
+              <span><a href="#">Mira: Please reconnect now.</a></span>
+              <span class="supporting">09:04</span>
+            </li>
+            <li>
+              <span><a href="#">Mira: Can you share the error code?</a></span>
+              <span class="supporting">Yesterday</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card panel-wide" aria-labelledby="recentTitle">
+          <div class="panel-head">
+            <h2 id="recentTitle">Recent tickets</h2>
+            <a href="#">View all</a>
+          </div>
+          <ul class="list">
+            <li>
+              <span><a href="#">RD-1047 Request a second monitor</a></span>
+              <span class="supporting">Open &middot; P4 &middot; Unassigned</span>
+            </li>
+            <li>
+              <span><a href="#">RD-1045 Printer offline on floor 3</a></span>
+              <span class="supporting">In progress &middot; P3 &middot; Mira</span>
+            </li>
+            <li>
+              <span><a href="#">RD-1042 VPN rejects my new password</a></span>
+              <span class="supporting">In progress &middot; P2 &middot; Mira</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/shell.js"></script>
+</body>
+</html>

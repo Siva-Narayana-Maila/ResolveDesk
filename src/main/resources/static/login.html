@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | ResolveDesk</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <section class="card login-panel" aria-labelledby="loginTitle">
+      <p class="brand-name">ResolveDesk</p>
+      <h1 id="loginTitle">Sign in to ResolveDesk</h1>
+      <p class="supporting">Access is provisioned by your organisation. Your account determines your role.</p>
+
+      <div class="alert alert-error" id="loginError" role="alert" hidden>
+        Email or password is incorrect.
+      </div>
+
+      <form id="loginForm" method="post" action="/login" novalidate>
+        <div class="field" id="emailField">
+          <label for="username">Email</label>
+          <input type="email" id="username" name="username" maxlength="254"
+                 autocomplete="username" autofocus required>
+          <div class="error" id="emailError"></div>
+        </div>
+
+        <div class="field" id="passwordField">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password"
+                 autocomplete="current-password" required>
+          <label class="checkbox-label" for="showPassword">
+            <input type="checkbox" id="showPassword"> Show password
+          </label>
+          <div class="error" id="passwordError"></div>
+        </div>
+
+        <button type="submit" class="btn" id="signIn" style="width:100%">Sign in</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
